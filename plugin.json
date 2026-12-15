@@ -1,0 +1,30 @@
+{
+  "id": "acode.packagemanager.pro",
+  "name": "Acode Package Manager Pro",
+  "main": "src/main.js",
+  "version": "1.0.0",
+  "license": "MIT",
+  "readme": "README.md",
+  "icon": "icon.png",
+  "description": "Search, install, update, and uninstall npm, pip, and Composer packages with a tap. One-tap Update All, vulnerability scan, and saved package bundles.",
+  "files": [],
+  "price": 80,
+  "author": {
+    "name": "Rakib",
+    "email": "Mdarakib25@gmail.com",
+    "github": "mdarakib25"
+  },
+  "minVersionCode": 290,
+  "changelogs": "changelogs.md",
+  "keywords": [
+    "npm",
+    "pip",
+    "composer",
+    "package manager",
+    "pro",
+    "update all",
+    "vulnerability",
+    "audit",
+    "bundles"
+  ]
+}
